@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" width="180" height="48">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#60A5FA"/>
+    </linearGradient>
+  </defs>
+  <rect width="180" height="48" rx="8" fill="transparent"/>
+  <g transform="translate(8,6)">
+    <circle cx="18" cy="18" r="18" fill="#071224"/>
+    <circle cx="18" cy="18" r="12" fill="none" stroke="url(#g1)" stroke-width="1.8" opacity="0.95"/>
+    <circle cx="18" cy="18" r="6" fill="url(#g1)"/>
+    <path d="M18 6 L18 30 M6 18 L30 18" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+  </g>
+  <g transform="translate(52,18)">
+    <text x="0" y="12" font-family="Inter, system-ui, Arial" font-size="20" fill="#ffffff" font-weight="800">VELTRA</text>
+    <text x="96" y="12" font-family="Inter, system-ui, Arial" font-size="20" fill="#3B82F6" font-weight="800">X</text>
+  </g>
+</svg>
